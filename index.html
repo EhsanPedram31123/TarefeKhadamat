@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعرفه خدمات رسانه‌ای خبرگزاری فارس</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;400;700&display=swap');
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            border-top: 10px solid #0056b3;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0056b3, #003d80);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            position: relative;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .header h2 {
+            margin: 10px 0 0;
+            font-size: 20px;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        .info-bar {
+            background: #eef4ff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            color: #555;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        thead {
+            background-color: #0056b3;
+            color: white;
+        }
+
+        th, td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            font-size: 15px;
+        }
+
+        th {
+            font-weight: 700;
+            position: sticky;
+            top: 0;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tbody tr:hover {
+            background-color: #f1f5ff;
+            transition: 0.3s;
+        }
+
+        .price {
+            font-weight: 700;
+            color: #0056b3;
+        }
+
+        .footer {
+            background: #f1f1f1;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            color: #777;
+            border-top: 1px solid #ddd;
+        }
+
+        / Responsive Design */
+        @media (max-width: 768px) {
+            .info-bar {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            th, td {
+                padding: 10px 5px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>خبرگزاری فارس</h1>
+        <h2>تعرفه خدمات رسانه‌ای خبرگزاری فارس</h2>
+    </div>
+
+    <div class="info-bar">
+        <span>سال: <strong>۱۴۰۵</strong></span>
+        <span>قیمت خدمات و نرخ نامه‌های سال ۱۴۰۵ (مبالغ به تومان)</span>
+    </div>
+
+    <div class="table-wrapper">
+ <table>
+            <thead>
+                <tr>
+                    <th>ردیف</th>
+                    <th>شرح خدمات</th>
+                    <th>مقدار / زمان</th>
+                    <th>مبلغ (تومان)</th>
+                    <th>توضیحات</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>۱</td><td>درج بنر در صفحه پیشخوان سایت</td><td>یک ماه</td><td class="price">۷۵ تا ۹۵ میلیون</td><td>بسته به جایگاه</td></tr>
+                <tr><td>۲</td><td>درج بنر در پیشخوان سرویس‌ها/استان‌ها</td><td>یک ماه</td><td class="price">۳۰ تا ۴۰ میلیون</td><td>بسته به جایگاه</td></tr>
+                <tr><td>۳</td><td>درج بنر در جایگاه انتهایی تمام اخبار</td><td>یک ماه</td><td class="price">۹۰ میلیون</td><td>بسته به جایگاه</td></tr>
+                <tr><td>۴</td><td>درج خبر وب‌ویدئو (اختصاصی در سرویس‌های سایت)</td><td>یک خبر</td><td class="price">۱۸ میلیون</td><td>-</td></tr>
+                <tr><td>۵</td><td>درج خبر وب‌ویدئو در صفحه ویژه بازار (اقتصادی)</td><td>یک خبر</td><td class="price">۱۱ میلیون</td><td>-</td></tr>
+                <tr><td>۶</td><td>پوشش رسانه‌ای خبری</td><td>یک برنامه</td><td class="price">۴ میلیون</td><td>۱.۵ ساعت</td></tr>
+                <tr><td>۷</td><td>تهیه مصاحبه و گزارش تحلیلی</td><td>۱۰۰۰ کلمه</td><td class="price">۱۲ میلیون</td><td>-</td></tr>
+                <tr><td>۸</td><td>تهیه گزارش تصویری و درج در صفحه ملی عکس</td><td>۱۵ تصویر</td><td class="price">۱۸ میلیون</td><td>-</td></tr>
+                <tr><td>۹</td><td>تولید خبر</td><td>یک خبر (۳۰۰ کلمه)</td><td class="price">۴ میلیون</td><td>-</td></tr>
+                <tr><td>۱۰</td><td>درج خبر در کانال تلگرام سراسری فارس</td><td>یک خبر</td><td class="price">۶ / ۹ / ۱۳ میلیون</td><td>با استیکر / بدون استیکر / با تک فارس</td></tr>
+                <tr><td>۱۱</td><td>درج خبر در پیام‌رسان‌های داخلی سراسری</td><td>یک خبر</td><td class="price">۴.۲ میلیون</td><td>ابتا، روبیکا، بله</td></tr>
+                <tr><td>۱۲</td><td>درج استوری اینستاگرام در صفحه سراسری</td><td>یک استوری</td><td class="price">۷ میلیون</td><td>-</td></tr>
+                <tr><td>۱۳</td><td>درج خبر در کانال تلگرام همه استان‌ها</td><td>یک خبر</td><td class="price">۱۷ میلیون</td><td>-</td></tr>
+                <tr><td>۱۴</td><td>درج خبر در پیام‌رسان‌های داخلی همه استان‌ها</td><td>یک خبر</td><td class="price">۷ تا ۹ میلیون</td><td>ابتا، روبیکا، بله</td></tr>
+                <tr><td>۱۵</td><td>درج استوری در صفحات اینستاگرام همه استان‌ها</td><td>یک استوری</td><td class="price">۱۸ میلیون</td><td>-</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        نرخ نامه خبرگزاری فارس - ۱۴۰۵
+    </div>
+</div>
+
+</body>
